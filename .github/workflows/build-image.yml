@@ -7,12 +7,12 @@ on:
         description: Zig version
         required: true
         type: string
-        default: 0.15.2
+        default: 0.17.1
       GHOSTTY_COMMIT:
-        description: Ghostty commit ID
+        description: Ghostty commit ID (defaults to vt-1.1.0)
         required: true
         type: string
-        default: d4ac93a0395d321b043ee0116dc8a1a384f0fb83
+        default: 58deb5fb92503433c9da25047f9e7932b0ef1a2c
       BUILD_VERSION:
         description: Build version (leave empty for run number and attempt)
         required: false
